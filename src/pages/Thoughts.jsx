@@ -19,7 +19,7 @@ const Thoughts = () => {
               {/* Name Field */}
               <div>
                 <label className="block text-sm font-bold mb-2">Your Name</label>
-                <input type="text" className="w-full bg-black/20 border border-white/10 rounded-lg p-3 text-white focus:border-arcRed focus:outline-none transition-colors" placeholder="e.g. Rudra Pratap" />
+                <input type="text" className="w-full bg-black/20 border border-white/10 rounded-lg p-3 text-white focus:border-arcRed focus:outline-none transition-colors" placeholder="e.g. Rudra Krishna" />
               </div>
               
               {/* Title Field */}
